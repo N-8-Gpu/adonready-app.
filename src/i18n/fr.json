@@ -1,0 +1,53 @@
+{
+  "app": {
+    "title": "Tableau de bord Adonready",
+    "tagline": "Coordonner des bâtiments plus sûrs grâce à la communauté"
+  },
+  "navigation": {
+    "home": "Accueil",
+    "log": "Journal",
+    "map": "Carte",
+    "landlord": "Propriétaire",
+    "ops": "Opérations",
+    "sponsor": "Sponsor",
+    "results": "Résultats"
+  },
+  "form": {
+    "submit": "Envoyer le rapport",
+    "description": "Description",
+    "location": "Lieu",
+    "category": "Catégorie",
+    "evidence": "Preuve",
+    "success": "Rapport enregistré"
+  },
+  "badge": {
+    "status": "Statut",
+    "open": "Ouvert",
+    "closed": "Fermé"
+  },
+  "map": {
+    "heading": "Carte de chaleur des risques",
+    "legendHigh": "Risque élevé",
+    "legendLow": "Risque faible"
+  },
+  "certificate": {
+    "download": "Télécharger le certificat",
+    "title": "Certificat d'inspection",
+    "body": "Ce document certifie les détails de l'inspection envoyés via Adonready.",
+    "footer": "Généré le"
+  },
+  "fileDrop": {
+    "label": "Déposez des fichiers ou cliquez pour téléverser",
+    "hint": "Prend en charge les photos et documents"
+  },
+  "routes": {
+    "heading": "Derniers itinéraires",
+    "empty": "Aucun itinéraire disponible"
+  },
+  "inventory": {
+    "heading": "Inventaire par bâtiment",
+    "building": "Bâtiment",
+    "count": "Quantité",
+    "status": "Statut"
+  }
+}

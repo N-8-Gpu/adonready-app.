@@ -1,0 +1,53 @@
+{
+  "app": {
+    "title": "Adonready Dashboard",
+    "tagline": "Coordinating safer buildings through community insight"
+  },
+  "navigation": {
+    "home": "Home",
+    "log": "Log",
+    "map": "Map",
+    "landlord": "Landlord",
+    "ops": "Operations",
+    "sponsor": "Sponsor",
+    "results": "Results"
+  },
+  "form": {
+    "submit": "Submit report",
+    "description": "Description",
+    "location": "Location",
+    "category": "Category",
+    "evidence": "Evidence",
+    "success": "Report saved"
+  },
+  "badge": {
+    "status": "Status",
+    "open": "Open",
+    "closed": "Closed"
+  },
+  "map": {
+    "heading": "Risk heatmap",
+    "legendHigh": "High risk",
+    "legendLow": "Low risk"
+  },
+  "certificate": {
+    "download": "Download certificate",
+    "title": "Certificate of Inspection",
+    "body": "This document certifies the inspection details submitted via Adonready.",
+    "footer": "Generated on"
+  },
+  "fileDrop": {
+    "label": "Drop files or click to upload",
+    "hint": "Supports photos and documents"
+  },
+  "routes": {
+    "heading": "Latest routes",
+    "empty": "No routes available"
+  },
+  "inventory": {
+    "heading": "Inventory by building",
+    "building": "Building",
+    "count": "Count",
+    "status": "Status"
+  }
+}
